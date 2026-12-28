@@ -1,0 +1,76 @@
+{
+ "extraction": {
+  "isInvoice": true,
+  "supplierName": {
+   "value": "Copperleaf Catering",
+   "source": "Copperleaf Catering"
+  },
+  "customerName": {
+   "value": "Tolland & Pryce Architects",
+   "source": "Tolland & Pryce Architects"
+  },
+  "invoiceNumber": {
+   "value": "CC-0093",
+   "source": "CC-0093"
+  },
+  "purchaseOrder": {
+   "value": null,
+   "source": null
+  },
+  "issueDate": {
+   "value": "2026-12-02",
+   "source": "2 December 2026"
+  },
+  "dueDate": {
+   "value": "2026-12-23",
+   "source": "23 December 2026"
+  },
+  "currency": {
+   "value": "GBP",
+   "source": "£"
+  },
+  "subtotal": {
+   "value": 618,
+   "source": "£618.00"
+  },
+  "discount": {
+   "value": null,
+   "source": null
+  },
+  "shipping": {
+   "value": null,
+   "source": null
+  },
+  "tax": {
+   "value": 123.6,
+   "source": "£123.60"
+  },
+  "total": {
+   "value": 714.6,
+   "source": "£714.60"
+  },
+  "lineItems": [
+   {
+    "description": "Working lunch, per person",
+    "quantity": 32,
+    "unitPrice": 11.5,
+    "amount": 368
+   },
+   {
+    "description": "Coffee and pastries",
+    "quantity": 32,
+    "unitPrice": 4.25,
+    "amount": 136
+   },
+   {
+    "description": "Staff, per hour",
+    "quantity": 6,
+    "unitPrice": 19,
+    "amount": 114
+   }
+  ]
+ },
+ "text": "Copperleaf Catering\n9 Orchard Row, Leeds\nINVOICE\nInvoice no. CC-0093\nInvoice date 2 December 2026\nDue date 23 December 2026\nBill to\nTolland & Pryce Architects\nDescription Qty Unit price Amount\nWorking lunch, per person 32 £11.50 £368.00\nCoffee and pastries 32 £4.25 £136.00\nStaff, per hour 6 £19.00 £114.00\nSubtotal £618.00\nVAT 20% £123.60\nTotal due £714.60\nThank you for your order.\nFictional sample document. The companies and people do not exist.",
+ "pages": [],
+ "model": "openai/gpt-oss-120b"
+}

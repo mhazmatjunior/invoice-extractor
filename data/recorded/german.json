@@ -1,0 +1,70 @@
+{
+ "extraction": {
+  "isInvoice": true,
+  "supplierName": {
+   "value": "Lindwerk Möbelbau GmbH",
+   "source": "Lindwerk Möbelbau GmbH"
+  },
+  "customerName": {
+   "value": "Café Morgenrot",
+   "source": "Café Morgenrot"
+  },
+  "invoiceNumber": {
+   "value": "2026-1187",
+   "source": "2026-1187"
+  },
+  "purchaseOrder": {
+   "value": null,
+   "source": null
+  },
+  "issueDate": {
+   "value": "2026-11-14",
+   "source": "14.11.2026"
+  },
+  "dueDate": {
+   "value": "2026-11-28",
+   "source": "28.11.2026"
+  },
+  "currency": {
+   "value": "EUR",
+   "source": "€"
+  },
+  "subtotal": {
+   "value": 6376.4,
+   "source": "6.376,40 €"
+  },
+  "discount": {
+   "value": null,
+   "source": null
+  },
+  "shipping": {
+   "value": 180,
+   "source": "180,00 €"
+  },
+  "tax": {
+   "value": 1245.72,
+   "source": "1.245,72 €"
+  },
+  "total": {
+   "value": 7802.12,
+   "source": "7.802,12 €"
+  },
+  "lineItems": [
+   {
+    "description": "Eichentisch, 120 × 80 cm",
+    "quantity": 4,
+    "unitPrice": 1234.5,
+    "amount": 4938
+   },
+   {
+    "description": "Stuhl, Buche geölt",
+    "quantity": 16,
+    "unitPrice": 89.9,
+    "amount": 1438.4
+   }
+  ]
+ },
+ "text": "Lindwerk Möbelbau GmbH\nAm Speicher 7, 20457 Hamburg\nUSt-IdNr. DE000000000\nRECHNUNG\nRechnungsnr. 2026-1187\nRechnungsdatum 14.11.2026\nFällig am 28.11.2026\nRechnung an\nCafé Morgenrot\nKastanienallee 3, Berlin\nBeschreibung Menge Einzelpreis Betrag\nEichentisch, 120 × 80 cm 4 1.234,50 € 4.938,00 €\nStuhl, Buche geölt 16 89,90 € 1.438,40 €\nZwischensumme 6.376,40 €\nLieferung 180,00 €\nMwSt. 19 % 1.245,72 €\nGesamtbetrag 7.802,12 €\nZahlbar innerhalb von 14 Tagen ohne Abzug.\nFictional sample document. The companies and people do not exist.",
+ "pages": [],
+ "model": "openai/gpt-oss-120b"
+}

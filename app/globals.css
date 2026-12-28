@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+  --color-desk: #e4eae6;
+  --color-paper: #ffffff;
+  --color-ink: #14231b;
+  --color-muted: #4d5f55;
+  --color-rule: #b9c6be;
+  --color-marker: #ffe14d;
+  --color-marker-soft: #fff6c7;
+  --color-pass: #1b6b43;
+}
+
+body {
+  background: var(--color-desk);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-pass);
+  outline-offset: 2px;
+}

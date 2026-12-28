@@ -1,0 +1,76 @@
+{
+ "extraction": {
+  "isInvoice": true,
+  "supplierName": {
+   "value": "Harbourline Print Ltd",
+   "source": "Harbourline Print Ltd"
+  },
+  "customerName": {
+   "value": "Fennwick Garden Centre",
+   "source": "Fennwick Garden Centre"
+  },
+  "invoiceNumber": {
+   "value": "HP-20418",
+   "source": "HP-20418"
+  },
+  "purchaseOrder": {
+   "value": "FG-7731",
+   "source": "FG-7731"
+  },
+  "issueDate": {
+   "value": "2026-11-16",
+   "source": "16 November 2026"
+  },
+  "dueDate": {
+   "value": "2026-12-16",
+   "source": "16 December 2026"
+  },
+  "currency": {
+   "value": "GBP",
+   "source": "£"
+  },
+  "subtotal": {
+   "value": 1091,
+   "source": "£1,091.00"
+  },
+  "discount": {
+   "value": 91,
+   "source": "-£91.00"
+  },
+  "shipping": {
+   "value": 25,
+   "source": "£25.00"
+  },
+  "tax": {
+   "value": 205,
+   "source": "VAT 20% £205.00"
+  },
+  "total": {
+   "value": 1230,
+   "source": "£1,230.00"
+  },
+  "lineItems": [
+   {
+    "description": "A5 seed catalogue, 24 pages",
+    "quantity": 500,
+    "unitPrice": 1.42,
+    "amount": 710
+   },
+   {
+    "description": "Plant label sheets",
+    "quantity": 40,
+    "unitPrice": 6.75,
+    "amount": 270
+   },
+   {
+    "description": "Window poster, A1",
+    "quantity": 6,
+    "unitPrice": 18.5,
+    "amount": 111
+   }
+  ]
+ },
+ "text": "Harbourline Print Ltd\n14 Quayside Yard, Bristol\nVAT no. GB 000 0000 00\nINVOICE\nInvoice no. HP-20418\nPO number FG-7731\nInvoice date 16 November 2026\nDue date 16 December 2026\nBill to\nFennwick Garden Centre\nMill Lane, Bath\nDescription Qty Unit price Amount\nA5 seed catalogue, 24 pages 500 £1.42 £710.00\nPlant label sheets 40 £6.75 £270.00\nWindow poster, A1 6 £18.50 £111.00\nSubtotal £1,091.00\nDiscount -£91.00\nDelivery £25.00\nVAT 20% £205.00\nTotal due £1,230.00\nPayment by bank transfer within 30 days.\nFictional sample document. The companies and people do not exist.",
+ "pages": [],
+ "model": "openai/gpt-oss-120b"
+}

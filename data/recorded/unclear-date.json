@@ -1,0 +1,70 @@
+{
+ "extraction": {
+  "isInvoice": true,
+  "supplierName": {
+   "value": "Bluecrest Pool Supply",
+   "source": "Bluecrest Pool Supply"
+  },
+  "customerName": {
+   "value": "Seaview Motel",
+   "source": "Seaview Motel"
+  },
+  "invoiceNumber": {
+   "value": "48820",
+   "source": "48820"
+  },
+  "purchaseOrder": {
+   "value": null,
+   "source": null
+  },
+  "issueDate": {
+   "value": "2026-03-04",
+   "source": "03/04/2026"
+  },
+  "dueDate": {
+   "value": "2026-04-03",
+   "source": "04/03/2026"
+  },
+  "currency": {
+   "value": "USD",
+   "source": "$"
+  },
+  "subtotal": {
+   "value": 337,
+   "source": "$337.00"
+  },
+  "discount": {
+   "value": null,
+   "source": null
+  },
+  "shipping": {
+   "value": null,
+   "source": null
+  },
+  "tax": {
+   "value": 26.96,
+   "source": "$26.96"
+  },
+  "total": {
+   "value": 363.96,
+   "source": "$363.96"
+  },
+  "lineItems": [
+   {
+    "description": "Chlorine tablets, 20 kg",
+    "quantity": 3,
+    "unitPrice": 94,
+    "amount": 282
+   },
+   {
+    "description": "Skimmer net",
+    "quantity": 2,
+    "unitPrice": 27.5,
+    "amount": 55
+   }
+  ]
+ },
+ "text": "Bluecrest Pool Supply\nUnit 5, Harbor Road\nINVOICE\nInvoice # 48820\nDate 03/04/2026\nDue 04/03/2026\nBill to\nSeaview Motel\nDescription Qty Unit price Amount\nChlorine tablets, 20 kg 3 $94.00 $282.00\nSkimmer net 2 $27.50 $55.00\nSubtotal $337.00\nSales tax $26.96\nTotal $363.96\nNet 30.\nFictional sample document. The companies and people do not exist.",
+ "pages": [],
+ "model": "openai/gpt-oss-120b"
+}
