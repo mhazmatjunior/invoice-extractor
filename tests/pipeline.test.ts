@@ -22,15 +22,17 @@ async function textOf(id: string) {
 let reply: { status: number; body: unknown; headers?: Record<string, string> };
 let requests: { url: string; body: any }[] = [];
 const counters = new Map<string, number>();
+let redisBroken = false;
 const server = createServer((req, res) => {
   let raw = "";
   req.on("data", (d) => (raw += d));
   req.on("end", () => {
     const body = JSON.parse(raw);
     if (req.url === "/redis/pipeline") {
+      if (redisBroken) return res.writeHead(401).end(JSON.stringify({ error: "WRONGPASS" }));
       const out = body.map(([command, key]: string[]) => {
-        if (command === "INCR") counters.set(key, (counters.get(key) ?? 0) + 1);
-        return { result: command === "INCR" ? counters.get(key) : 1 };
+        if (command.toUpperCase() === "INCR") counters.set(key, (counters.get(key) ?? 0) + 1);
+        return { result: command.toUpperCase() === "INCR" ? counters.get(key) : 1 };
       });
       return res.end(JSON.stringify(out));
     }
@@ -152,4 +154,10 @@ test("online, uploads stay off without a counter and stop at the limits", async 
   await countUpload("2.2.2.2"); // the blocked try above did not use up the shared limit
   await assert.rejects(countUpload("3.3.3.3"), /upload limit/);
   delete process.env.PUBLIC_DEMO;
+});
+
+test("if the counter breaks, uploads are refused instead of unlimited", async () => {
+  redisBroken = true;
+  await assert.rejects(countUpload("4.4.4.4"), /not available right now/);
+  redisBroken = false;
 });

@@ -38,4 +38,4 @@ You need Node.js 20.11 or newer and a free Groq API key.
 
 ## Checks
 
-`npm test` runs without any keys. `npm run typecheck` and `npm run build` cover the rest.
+`npm run check:redis` tests the Upstash values in `.env`. `npm test` runs without any keys. `npm run typecheck` and `npm run build` cover the rest.
